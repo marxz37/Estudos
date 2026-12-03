@@ -21,9 +21,19 @@ Esta pasta reúne atividades introdutórias, listas de exercícios e projetos pr
 
 | Tema | Exercícios e materiais |
 | --- | --- |
-| [Árvore binária](listas/estruturas-de-dados/arvore-binaria/) | Exercícios 03 a 09 em C# e [desenho do exercício 10](listas/estruturas-de-dados/arvore-binaria/Exercicio10_Desenho.txt). |
+| [Árvore binária](listas/estruturas-de-dados/arvore-binaria/) | No [exercício 01](listas/estruturas-de-dados/arvore-binaria/Exercicio01.cs), a solução percorre a árvore recursivamente para contar folhas e nós internos separadamente. A pasta também tem os exercícios 03 a 09 e o [desenho do exercício 10](listas/estruturas-de-dados/arvore-binaria/Exercicio10_Desenho.txt). |
 | [Aula prática 13 — Árvore AVL](listas/estruturas-de-dados/aula-13-avl/) | Exercícios 01 a 06 e o programa de estudo [`arvoreAVL.cs`](listas/estruturas-de-dados/aula-13-avl/arvoreAVL.cs). |
 | [Aula prática 14 — Tabela hash](listas/estruturas-de-dados/aula-14-hash/) | Exercícios 01 a 06 em C# e [saída passo a passo do exercício 07](listas/estruturas-de-dados/aula-14-hash/Exercicio07.txt). |
+
+## Complexidade e ordenação
+
+| Exercício | Objetivo e solução |
+| --- | --- |
+| [Contagem de operações](listas/complexidade/ContagemDeOperacoes.cs) | Representar `5n + 4n³` em código: um laço soma cinco operações por iteração, e três laços aninhados somam quatro por combinação. |
+| [Experimento com seleção](listas/ordenacao/SelecaoOrdenada.cs) | Medir comparações, movimentações e tempo do Selection Sort em vetores aleatórios, ordenados e inversamente ordenados. O programa usa 1.000 elementos e registra dez rodadas por tipo de entrada. |
+| [Comparação de ordenações](listas/ordenacao/CompararOrdenacoes.cs) | Comparar Heap Sort, Quick Sort e Merge Sort com os mesmos tipos de entrada, até 500 mil elementos. A solução mede dez rodadas por combinação, verifica se os vetores ficaram ordenados e gera arquivos de resultados e amostras localmente. |
+
+O [estudo de ordenação simples](listas/Ordena%C3%A7%C3%A3o%20Simples/Exercicio01.cs), já presente no repositório, compara seleção, bolha e inserção. Execute os experimentos em um diretório de trabalho separado para não sobrescrever arquivos de resultados de outra execução.
 
 ## Projetos práticos
 
