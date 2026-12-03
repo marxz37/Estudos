@@ -1,0 +1,74 @@
+{
+  "photos": [
+    {
+      "albumId": 1,
+      "id": 1,
+      "title": "accusamus beatae ad facilis cum similique qui sunt",
+      "url": "https://picsum.photos/seed/1/600",
+      "thumbnailUrl": "https://picsum.photos/seed/1/150"
+    },
+    {
+      "albumId": 1,
+      "id": 2,
+      "title": "reprehenderit est deserunt velit ipsam",
+      "url": "https://picsum.photos/seed/2/600",
+      "thumbnailUrl": "https://picsum.photos/seed/2/150"
+    },
+    {
+      "albumId": 1,
+      "id": 3,
+      "title": "officia porro iure quia iusto qui ipsa ut modi",
+      "url": "https://picsum.photos/seed/3/600",
+      "thumbnailUrl": "https://picsum.photos/seed/3/150"
+    },
+    {
+      "albumId": 1,
+      "id": 4,
+      "title": "culpa odio esse rerum omnis laboriosam voluptate repudiandae",
+      "url": "https://picsum.photos/seed/4/600",
+      "thumbnailUrl": "https://picsum.photos/seed/4/150"
+    },
+    {
+      "albumId": 1,
+      "id": 5,
+      "title": "natus nisi omnis corporis facere molestiae rerum in",
+      "url": "https://picsum.photos/seed/5/600",
+      "thumbnailUrl": "https://picsum.photos/seed/5/150"
+    },
+    {
+      "albumId": 1,
+      "id": 6,
+      "title": "accusamus ea aliquid et amet sequi nemo",
+      "url": "https://picsum.photos/seed/6/600",
+      "thumbnailUrl": "https://picsum.photos/seed/6/150"
+    },
+    {
+      "albumId": 1,
+      "id": 7,
+      "title": "officia delectus consequatur vero aut veniam explicabo molestias",
+      "url": "https://picsum.photos/seed/7/600",
+      "thumbnailUrl": "https://picsum.photos/seed/7/150"
+    },
+    {
+      "albumId": 1,
+      "id": 8,
+      "title": "aut porro officiis laborum odit ea laudantium corporis",
+      "url": "https://picsum.photos/seed/8/600",
+      "thumbnailUrl": "https://picsum.photos/seed/8/150"
+    },
+    {
+      "albumId": 1,
+      "id": 9,
+      "title": "qui eius qui autem sed",
+      "url": "https://picsum.photos/seed/9/600",
+      "thumbnailUrl": "https://picsum.photos/seed/9/150"
+    },
+    {
+      "albumId": 1,
+      "id": 10,
+      "title": "beatae et provident et ut vel",
+      "url": "https://picsum.photos/seed/10/600",
+      "thumbnailUrl": "https://picsum.photos/seed/10/150"
+    }
+  ]
+}

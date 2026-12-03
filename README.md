@@ -4,32 +4,29 @@ Repositório pessoal de atividades acadêmicas e exercícios práticos desenvolv
 
 ## Conteúdo
 
-Atualmente, o repositório reúne exercícios e projetos práticos em **C#**, organizados por etapa de aprendizagem:
-
-- fundamentos da linguagem e entrada/saída de dados;
-- operadores, estruturas condicionais e estruturas de repetição;
-- vetores e matrizes;
-- métodos, parâmetros e decomposição de problemas;
-- manipulação de strings e dados em formato CSV;
-- algoritmos e estruturas de dados, incluindo árvores binárias, árvores AVL e tabelas hash;
-- projetos de console que combinam diferentes conceitos da linguagem.
+- [C# e algoritmos](csharp/): fundamentos, recursão, coleções, ordenação, árvores, tabelas hash e projetos de console.
+- [Banco de dados](banco-de-dados/): modelos físicos, dados de teste e consultas em PostgreSQL.
+- [Desenvolvimento Web Back-End](desenvolvimento-web-backend/): práticas com React, consumo de APIs REST, Node.js e MySQL.
 
 ## Organização
 
 ```text
+banco-de-dados/
+├── lista-02-modelagem/
+└── lista-03-clinica-veterinaria/
 csharp/
-├── atividades-iniciais/  # Primeiros exercícios e práticas da linguagem
+├── atividades-iniciais/
 ├── listas/
-│   ├── ATP/                # Listas numeradas de 01 a 08
-│   └── estruturas-de-dados/
-│       ├── arvore-binaria/
-│       ├── aula-13-avl/
-│       └── aula-14-hash/
 └── projetos/
-    └── jogo-do-rato/     # Labirinto gerado e percorrido no console
+desenvolvimento-web-backend/
+├── ap10-react-fetch/
+├── ap11-react-axios/
+├── ap12-api-continentes/
+├── mysql-loja/
+└── react-area-triangulo/
 ```
 
-A árvore acima mostra os principais caminhos; há outras listas em [`csharp/listas`](csharp/listas/). Consulte o [guia da seção de C#](csharp/README.md) para ver os temas, os materiais de apoio e como executar os exercícios.
+Os guias de cada disciplina indicam o objetivo dos exercícios, como as soluções foram implementadas e o que é necessário para executá-las.
 
 ## Objetivo
 

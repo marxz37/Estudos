@@ -8,6 +8,13 @@
 .vscode/
 **/.vscode/
 
+# Práticas web: dependências, build e configuração local
+/desenvolvimento-web-backend/**/node_modules/
+/desenvolvimento-web-backend/**/dist/
+/desenvolvimento-web-backend/**/.env
+/desenvolvimento-web-backend/**/.env.*
+!/desenvolvimento-web-backend/**/.env.example
+
 # Sistema operacional
 .DS_Store
 Thumbs.db

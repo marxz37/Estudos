@@ -1,0 +1,32 @@
+{
+    "continents": [
+      {
+        "code": "AF",
+        "name": "África"
+      },
+      {
+        "code": "AM",
+        "name": "América"
+      },
+      {
+        "code": "AS",
+        "name": "Ásia"
+      },
+      {
+        "code": "EU",
+        "name": "Europa"
+      },
+      {
+        "code": "OC",
+        "name": "Oceania"
+      },
+      {
+        "code": "AN",
+        "name": "Antártida"
+      },
+      {
+        "code": "SA",
+        "name": "America do Sul"
+      }
+    ]
+  }
