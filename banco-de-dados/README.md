@@ -1,13 +1,13 @@
 # Banco de dados
 
-Exercícios de modelagem relacional e SQL em PostgreSQL. Os scripts contêm a solução e, na Lista 03, os diagramas originais mostram como o modelo chegou ao esquema de tabelas.
+Exercícios de modelagem relacional e SQL em PostgreSQL. Os diagramas mostram como as entidades e os relacionamentos foram convertidos em tabelas e chaves nos scripts.
 
 ## Lista 02 — Modelagem
 
-| Exercício | Objetivo e solução |
-| --- | --- |
-| [01 — Modelo acadêmico](lista-02-modelagem/exercicio-01-escola.sql) | Modelar alunos, disciplinas, professores, turmas, matrículas e notas. A solução usa o esquema `ex01`, chaves compostas para identificar turmas e matrículas, e restrições para preservar as relações e validar os dados. |
-| [11 — Modelo empresarial](lista-02-modelagem/exercicio-11-empresa.sql) | Modelar departamentos, empregados, projetos e dependentes. A solução usa o esquema `ex11`, uma chave estrangeira autorreferente para a supervisão e a tabela `trabalha_em` para relacionar empregados a projetos. |
+| Exercício e script SQL | Objetivo e solução | Diagramas da entrega |
+| --- | --- | --- |
+| [01 — Modelo acadêmico](lista-02-modelagem/exercicio-01-escola.sql) | Modelar alunos, disciplinas, professores, turmas, matrículas e notas. A solução usa o esquema `ex01`, chaves compostas para identificar turmas e matrículas, e restrições para preservar as relações e validar os dados. | [Conceitual](lista-02-modelagem/diagramas/exercicio-01-conceitual.png) · [Lógico](lista-02-modelagem/diagramas/exercicio-01-logico.png) |
+| [11 — Modelo empresarial](lista-02-modelagem/exercicio-11-empresa.sql) | Modelar departamentos, empregados, projetos e dependentes. A solução usa o esquema `ex11`, uma chave estrangeira autorreferente para a supervisão e a tabela `trabalha_em` para relacionar empregados a projetos. | [Conceitual](lista-02-modelagem/diagramas/exercicio-11-conceitual.png) · [Lógico](lista-02-modelagem/diagramas/exercicio-11-logico.png) |
 
 ## Lista 03 — Clínica veterinária
 
