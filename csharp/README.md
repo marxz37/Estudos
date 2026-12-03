@@ -1,6 +1,6 @@
 # Estudos de C#
 
-Esta pasta reúne atividades introdutórias, listas de exercícios e projetos práticos. Os programas são independentes: execute um arquivo por vez.
+Esta pasta reúne atividades introdutórias, listas de exercícios e projetos práticos. Execute os exercícios isolados um por vez; os projetos com vários arquivos têm instruções próprias.
 
 ## Trilhas de conteúdo
 
@@ -16,6 +16,7 @@ Esta pasta reúne atividades introdutórias, listas de exercícios e projetos pr
 | [ATP — Lista 07](listas/ATP/lista-07/) | Métodos, parâmetros, vetores e matrizes | 13 |
 | [ATP — Lista 08](listas/ATP/lista-08/) | Strings, processamento de texto e CSV | 11 |
 | [Jogo do Rato](projetos/jogo-do-rato/) | Labirinto aleatório, busca em largura e movimentação no console | 1 projeto |
+| [Sistema Logístico](projetos/sistema-logistico/) | Catálogo, estoque, fila de despacho e rotas de entrega | 1 projeto em dupla |
 
 ## Estruturas de dados
 
@@ -40,6 +41,10 @@ O [estudo de ordenação simples](listas/Ordena%C3%A7%C3%A3o%20Simples/Exercicio
 ### Jogo do Rato
 
 O arquivo [`JogoDoRato.cs`](projetos/jogo-do-rato/JogoDoRato.cs) gera um labirinto aleatório, valida se existe um caminho entre a entrada e a saída e acompanha a movimentação de um rato pelo cenário no console.
+
+### Sistema Logístico
+
+Trabalho final de Estrutura de Dados em dupla com Luiz Fernando. A aplicação de console integra catálogo e estoque, pedidos e rotas de entrega. Consulte o [README do projeto](projetos/sistema-logistico/README.md) para ver as estruturas usadas e como rodar com o .NET 10.
 
 ## Como executar um exercício
 

@@ -3,6 +3,7 @@
 **/obj/
 *.user
 *.suo
+/csharp/projetos/sistema-logistico/log_logistica.txt
 
 # Visual Studio Code
 .vscode/

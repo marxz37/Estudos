@@ -4,7 +4,7 @@ Repositório pessoal de atividades acadêmicas e exercícios práticos desenvolv
 
 ## Conteúdo
 
-- [C# e algoritmos](csharp/): fundamentos, recursão, coleções, ordenação, árvores, tabelas hash e projetos de console.
+- [C# e algoritmos](csharp/): fundamentos, recursão, coleções, ordenação, árvores, tabelas hash e projetos de console, incluindo o [Sistema Logístico](csharp/projetos/sistema-logistico/).
 - [Banco de dados](banco-de-dados/): modelos físicos, dados de teste e consultas em PostgreSQL.
 - [Desenvolvimento Web Back-End](desenvolvimento-web-backend/): práticas com React, consumo de APIs REST, Node.js e MySQL.
 
@@ -18,6 +18,8 @@ csharp/
 ├── atividades-iniciais/
 ├── listas/
 └── projetos/
+    ├── jogo-do-rato/
+    └── sistema-logistico/
 desenvolvimento-web-backend/
 ├── ap10-react-fetch/
 ├── ap11-react-axios/
