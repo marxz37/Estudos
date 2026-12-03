@@ -1,21 +1,29 @@
 # Estudos de C#
 
-Esta pasta reúne atividades introdutórias, oito listas de exercícios e projetos práticos. Os arquivos foram preservados como soluções independentes e receberam nomes padronizados para facilitar a navegação.
+Esta pasta reúne atividades introdutórias, listas de exercícios e projetos práticos. Os programas são independentes: execute um arquivo por vez.
 
 ## Trilhas de conteúdo
 
 | Seção | Conteúdo principal | Exercícios |
 | --- | --- | ---: |
-| `atividades-iniciais` | Sintaxe, operadores, entrada e saída, condicionais e laços | 36 |
-| `lista-01` | Fundamentos, variáveis e cálculos | 13 |
-| `lista-02` | Estruturas condicionais e `switch` | 15 |
-| `lista-03` | Estruturas de repetição | 10 |
-| `lista-04` | Repetições, validações e problemas aplicados | 8 |
-| `lista-05` | Vetores e operações com conjuntos de dados | 10 |
-| `lista-06` | Matrizes e processamento bidimensional | 9 |
-| `lista-07` | Métodos, parâmetros, vetores e matrizes | 13 |
-| `lista-08` | Strings, processamento de texto e CSV | 11 |
-| `projetos/jogo-do-rato` | Labirinto aleatório, busca em largura e movimentação no console | 1 projeto |
+| [Atividades iniciais](atividades-iniciais/) | Sintaxe, operadores, entrada e saída, condicionais e laços | 36 |
+| [ATP — Lista 01](listas/ATP/lista-01/) | Fundamentos, variáveis e cálculos | 13 |
+| [ATP — Lista 02](listas/ATP/lista-02/) | Estruturas condicionais e `switch` | 15 |
+| [ATP — Lista 03](listas/ATP/lista-03/) | Estruturas de repetição | 10 |
+| [ATP — Lista 04](listas/ATP/lista-04/) | Repetições, validações e problemas aplicados | 8 |
+| [ATP — Lista 05](listas/ATP/lista-05/) | Vetores e operações com conjuntos de dados | 10 |
+| [ATP — Lista 06](listas/ATP/lista-06/) | Matrizes e processamento bidimensional | 9 |
+| [ATP — Lista 07](listas/ATP/lista-07/) | Métodos, parâmetros, vetores e matrizes | 13 |
+| [ATP — Lista 08](listas/ATP/lista-08/) | Strings, processamento de texto e CSV | 11 |
+| [Jogo do Rato](projetos/jogo-do-rato/) | Labirinto aleatório, busca em largura e movimentação no console | 1 projeto |
+
+## Estruturas de dados
+
+| Tema | Exercícios e materiais |
+| --- | --- |
+| [Árvore binária](listas/estruturas-de-dados/arvore-binaria/) | Exercícios 03 a 09 em C# e [desenho do exercício 10](listas/estruturas-de-dados/arvore-binaria/Exercicio10_Desenho.txt). |
+| [Aula prática 13 — Árvore AVL](listas/estruturas-de-dados/aula-13-avl/) | Exercícios 01 a 06 e o programa de estudo [`arvoreAVL.cs`](listas/estruturas-de-dados/aula-13-avl/arvoreAVL.cs). |
+| [Aula prática 14 — Tabela hash](listas/estruturas-de-dados/aula-14-hash/) | Exercícios 01 a 06 em C# e [saída passo a passo do exercício 07](listas/estruturas-de-dados/aula-14-hash/Exercicio07.txt). |
 
 ## Projetos práticos
 
@@ -25,10 +33,16 @@ O arquivo [`JogoDoRato.cs`](projetos/jogo-do-rato/JogoDoRato.cs) gera um labirin
 
 ## Como executar um exercício
 
-Cada arquivo contém um programa separado. Para testar um exercício sem misturar as classes e os métodos `Main` dos demais arquivos:
+Com o SDK do .NET 10 ou mais recente, execute um arquivo `.cs` diretamente. A partir da raiz do repositório, por exemplo:
+
+```sh
+dotnet run --file csharp/listas/estruturas-de-dados/aula-14-hash/Exercicio01.cs
+```
+
+Se o seu SDK não aceitar `--file`, crie um projeto de console separado:
 
 1. crie um projeto de console com `dotnet new console`;
 2. substitua o conteúdo do `Program.cs` pelo código do exercício escolhido;
 3. execute o projeto com `dotnet run`.
 
-> O arquivo de projeto mantido nesta pasta pertence ao histórico de estudos. Como há vários programas independentes no mesmo diretório, eles não foram projetados para compilação conjunta.
+Os arquivos `.txt` são materiais de apoio e podem ser abertos em qualquer editor de texto.

@@ -1,0 +1,64 @@
+EXERCICIO 10 - DESENHO DA ARVORE BINARIA DE PESQUISA
+
+Apos inserir 24, 66, 71, 13, 17, 23, 49, 31, 37, 82 e 11:
+
+                 24
+               /    \
+             13      66
+            /  \    /  \
+           11  17  49   71
+                 \  /     \
+                 23 31     82
+                      \
+                      37
+
+CaminharCentral: 11 13 17 23 24 31 37 49 66 71 82
+CaminharPre:     24 13 11 17 23 66 49 31 37 71 82
+CaminharPos:     11 23 17 13 37 31 49 82 71 66 24
+Pesquisar 49: encontrado (24 -> 66 -> 49)
+
+Apos remover 82:
+
+                 24
+               /    \
+             13      66
+            /  \    /  \
+           11  17  49   71
+                 \  /
+                 23 31
+                      \
+                      37
+
+Apos remover 13 (substituido pelo maior da subarvore esquerda: 11):
+
+                 24
+               /    \
+             11      66
+               \    /  \
+               17  49   71
+                 \  /
+                 23 31
+                      \
+                      37
+
+Apos remover 23:
+
+                 24
+               /    \
+             11      66
+               \    /  \
+               17  49   71
+                   /
+                  31
+                    \
+                    37
+
+Apos remover 49 (substituido pelo filho esquerdo 31):
+
+                 24
+               /    \
+             11      66
+               \    /  \
+               17  31   71
+                     \
+                     37

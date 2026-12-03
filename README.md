@@ -10,7 +10,8 @@ Atualmente, o repositório reúne exercícios e projetos práticos em **C#**, or
 - operadores, estruturas condicionais e estruturas de repetição;
 - vetores e matrizes;
 - métodos, parâmetros e decomposição de problemas;
-- manipulação de strings e dados em formato CSV.
+- manipulação de strings e dados em formato CSV;
+- algoritmos e estruturas de dados, incluindo árvores binárias, árvores AVL e tabelas hash;
 - projetos de console que combinam diferentes conceitos da linguagem.
 
 ## Organização
@@ -19,19 +20,16 @@ Atualmente, o repositório reúne exercícios e projetos práticos em **C#**, or
 csharp/
 ├── atividades-iniciais/  # Primeiros exercícios e práticas da linguagem
 ├── listas/
-│   ├── lista-01/
-│   ├── lista-02/
-│   ├── lista-03/
-│   ├── lista-04/
-│   ├── lista-05/
-│   ├── lista-06/
-│   ├── lista-07/
-│   └── lista-08/
+│   ├── ATP/                # Listas numeradas de 01 a 08
+│   └── estruturas-de-dados/
+│       ├── arvore-binaria/
+│       ├── aula-13-avl/
+│       └── aula-14-hash/
 └── projetos/
     └── jogo-do-rato/     # Labirinto gerado e percorrido no console
 ```
 
-Cada arquivo `.cs` representa um exercício independente ou um projeto prático. Consulte o [guia da seção de C#](csharp/README.md) para ver os temas de cada lista, os projetos e as orientações de execução.
+A árvore acima mostra os principais caminhos; há outras listas em [`csharp/listas`](csharp/listas/). Consulte o [guia da seção de C#](csharp/README.md) para ver os temas, os materiais de apoio e como executar os exercícios.
 
 ## Objetivo
 
