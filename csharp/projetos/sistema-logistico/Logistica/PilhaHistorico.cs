@@ -26,6 +26,11 @@ class PilhaHistorico
     private CelulaHistorico topo;
     private int quantidade;
 
+    public bool TemEnderecoAnterior()
+    {
+        return quantidade > 1;
+    }
+
     public void Empilhar(Pedido pedido)
     {
         topo = new CelulaHistorico(pedido, topo);

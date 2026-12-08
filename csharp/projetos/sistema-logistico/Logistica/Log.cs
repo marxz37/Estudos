@@ -7,8 +7,10 @@ class Log
     {
         try
         {
-            using StreamWriter arquivo = new StreamWriter("log_logistica.txt", true);
-            arquivo.WriteLine(DateTime.Now + " - " + operacao);
+            using (StreamWriter arquivo = new StreamWriter("log_logistica.txt", true))
+            {
+                arquivo.WriteLine(DateTime.Now + " - " + operacao);
+            }
         }
         catch (Exception)
         {

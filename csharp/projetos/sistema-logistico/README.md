@@ -2,7 +2,7 @@
 
 Trabalho final de Estrutura de Dados da PUC Minas, desenvolvido em dupla por [Marx Bento](https://github.com/marxz37) e [Luiz Fernando](https://github.com/euluizsalomao). O projeto simula, pelo console, o fluxo entre catálogo, estoque, criação de pedidos, despacho e entrega.
 
-Esta cópia preserva o código e o catálogo do [repositório original](https://github.com/euluizsalomao/sistema-logistico-CS), na revisão [`f2367ee`](https://github.com/euluizsalomao/sistema-logistico-CS/commit/f2367ee9a74bdfd1874a338c01bfdfe7d2d44598).
+Esta cópia preserva o código e o catálogo do [repositório original](https://github.com/euluizsalomao/sistema-logistico-CS), na revisão [`9aeab09`](https://github.com/euluizsalomao/sistema-logistico-CS/commit/9aeab091dfb2b371fd1d58b668b4ba21a34c6d0e).
 
 ## Como a solução funciona
 

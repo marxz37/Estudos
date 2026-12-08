@@ -455,7 +455,7 @@ class MenuLogistica
     {
         Console.Write(mensagem);
         string texto = Console.ReadLine();
-        if (string.IsNullOrWhiteSpace(texto))
+        if (texto == null || texto.Trim() == "")
         {
             throw new ArgumentException("Preencha o campo.");
         }
@@ -464,10 +464,6 @@ class MenuLogistica
 
     private static int LerInteiro(string mensagem)
     {
-        if (!int.TryParse(LerTexto(mensagem), out int numero))
-        {
-            throw new ArgumentException("Informe um número inteiro.");
-        }
-        return numero;
+        return int.Parse(LerTexto(mensagem));
     }
 }

@@ -102,10 +102,6 @@ class Pedido
 
         decimal novoValor = valorTotal + produto.Preco * quantidade;
         long pesoItem = (long)produto.PesoGramas * quantidade;
-        if (pesoItem > long.MaxValue - pesoTotal)
-        {
-            throw new Exception("O peso total do pedido excede o limite.");
-        }
 
         if (posicao < quantidadeItens)
         {

@@ -107,26 +107,25 @@ class RotaEntrega
 
     public string Retornar()
     {
-        Pedido saida = historico.Desempilhar();
-        if (saida == null)
+        if (!historico.TemEnderecoAnterior())
         {
             return null;
         }
 
+        historico.Desempilhar();
         Pedido destino = historico.ConsultarTopo();
         pacotes.Posicionar(destino);
-        if (destino == null)
-        {
-            Log.Registrar("Rota de " + entregador + ": último endereço retirado, sem endereço anterior.");
-            return null;
-        }
-
         Log.Registrar("Rota de " + entregador + ": retorno para " + destino.Endereco + ".");
         return destino.Endereco;
     }
 
     public void MostrarHistorico()
     {
+        Pedido destino = historico.ConsultarTopo();
+        if (destino != null)
+        {
+            Console.WriteLine("Endereço atual: " + destino.Endereco);
+        }
         historico.Mostrar();
     }
 }
